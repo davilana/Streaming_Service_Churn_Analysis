@@ -1,4 +1,5 @@
 # Streaming Service Churn Analysis
+This project simulates streaming service customer behavior and analyzes the factors that contribute to customer churn using Python and data visualization techniques.
 
 ## Project Overview
 This project is a synthetic simulation of streaming service customer behavior and analyzes factors contributing to customer churn rates.
